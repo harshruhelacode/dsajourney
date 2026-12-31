@@ -15,3 +15,6 @@ def insertSort(arr):
 
 
 print(insertSort(arr))
+
+#worst case complexity O(n^2)
+# space complexity is O(n)

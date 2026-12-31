@@ -11,5 +11,6 @@ def selectionSort(arr):
     return arr
 
 
-
+#time complexity will be O(n**2)
+#space complexity will be o(1)
 print(selectionSort(arr))
